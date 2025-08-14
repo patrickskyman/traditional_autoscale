@@ -1,0 +1,1377 @@
+[
+    {
+        "timestamp": 1734545163.8686862,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545170.2496629,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545176.7566998,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545183.414527,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545189.9610639,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545196.55455,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545202.923946,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545209.66865,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545216.324838,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545223.0632331,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    },
+    {
+        "timestamp": 1734545229.67041,
+        "pods": [
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-5pp9t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-g5z5k",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "sentiment-mapreduce-6fdd7cf594-ltq5c",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-state-metrics-0",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-4nf45",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "collector-d2vpb",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gmp-operator-59cccb8d5b-dlzp4",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "event-exporter-gke-546c98df56-tt5q6",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "fluentbit-gke-qb6bh",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "fluentbit-gke-sq4jn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "gke-metrics-agent-fd92f",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "gke-metrics-agent-rqvh5",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-autoscaler-696cc5598c-82zkq",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-n5zj9",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "konnectivity-agent-f745f9b8-wcgqz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-pk7xk",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "kube-dns-56cc7bc5d8-wtp8v",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-dns-autoscaler-6f896b6968-zts7b",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "kube-proxy-gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "l7-default-backend-7bd9cb456f-s8zwj",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "metrics-server-v1.30.3-647f4bb7b6-4sfxp",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            },
+            {
+                "pod_name": "pdcsi-node-vvnkn",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-m3nz"
+            },
+            {
+                "pod_name": "pdcsi-node-z7f5q",
+                "status": "Running",
+                "node": "gke-mapreduce-cluster-default-pool-c8f58bc7-3x8t"
+            }
+        ]
+    }
+]

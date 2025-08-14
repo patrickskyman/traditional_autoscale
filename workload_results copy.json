@@ -1,0 +1,4759 @@
+{
+    "performance_data": [
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 787.9469394683838,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 793.9450740814209,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 893.9540386199951,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 887.7880573272705,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 883.6169242858887,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 876.0299682617188,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 928.135871887207,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 617.8629398345947,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 646.928071975708,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 983.367919921875,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 978.1529903411865,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 669.4698333740234,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 679.448127746582,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 973.9007949829102,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 704.395055770874,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 1024.8749256134033,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 1039.9610996246338,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 1029.25705909729,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 700.2019882202148,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 1007.2948932647705,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 627.7198791503906,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 627.1922588348389,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 612.3678684234619,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 623.2876777648926,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.7100715637207,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 626.7750263214111,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 659.0960025787354,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 624.5739459991455,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 696.0070133209229,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 624.5720386505127,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 689.7680759429932,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 636.9118690490723,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 625.474214553833,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 669.6910858154297,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 646.2869644165039,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 641.6571140289307,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 696.9599723815918,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 679.7139644622803,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 675.3408908843994,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 697.288990020752,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 607.8448295593262,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 616.2769794464111,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 595.2339172363281,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 615.3340339660645,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 661.0519886016846,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 657.9642295837402,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 602.7851104736328,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 618.4229850769043,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 621.514081954956,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 610.0869178771973,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 605.81374168396,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 616.0311698913574,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 624.335765838623,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 622.1268177032471,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 631.9191455841064,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 676.0520935058594,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 654.6378135681152,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 656.9101810455322,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 660.0861549377441,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 680.6190013885498,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 627.6199817657471,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 604.0530204772949,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 597.9950428009033,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 625.1590251922607,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 596.3740348815918,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 618.5846328735352,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 644.7150707244873,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 622.6229667663574,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 626.4450550079346,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 610.476016998291,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 604.9900054931641,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 617.6929473876953,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 611.677885055542,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 686.8610382080078,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 669.403076171875,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 612.1141910552979,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 626.0397434234619,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 634.7541809082031,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 612.8537654876709,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 682.8479766845703,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 688.9550685882568,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 633.6231231689453,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 605.816125869751,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 607.8479290008545,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 607.8999042510986,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 623.7728595733643,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 608.0951690673828,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 614.6528720855713,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 670.9189414978027,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 603.2016277313232,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 598.4940528869629,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 658.2241058349609,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 668.8110828399658,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 611.0436916351318,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 628.446102142334,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 662.7099514007568,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 657.8989028930664,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 609.489917755127,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 609.0579032897949,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 677.8099536895752,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 631.7307949066162,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 617.0217990875244,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 635.6353759765625,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 606.1129570007324,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 638.1709575653076,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 611.7172241210938,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 624.2036819458008,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 624.2148876190186,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 606.8990230560303,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 595.1712131500244,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 607.3873043060303,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 629.5390129089355,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 630.389928817749,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 641.4101123809814,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 600.1489162445068,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 603.2321453094482,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 627.2079944610596,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 634.7341537475586,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 641.7100429534912,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 656.1009883880615,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 691.5090084075928,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 609.6129417419434,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 618.3261871337891,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 605.4558753967285,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 608.3409786224365,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 620.1751232147217,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 627.9468536376953,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 635.6239318847656,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 647.5698947906494,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 596.3613986968994,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 654.0989875793457,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 630.3977966308594,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 628.8161277770996,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 627.3210048675537,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 638.4661197662354,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 598.4158515930176,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 628.8650035858154,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 627.3899078369141,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 654.6139717102051,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 616.7800426483154,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 617.1081066131592,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 640.7101154327393,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 604.7627925872803,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 666.8562889099121,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 610.9051704406738,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 615.6432628631592,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 613.1629943847656,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 621.2887763977051,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 620.959997177124,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 630.4287910461426,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 714.3988609313965,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 640.0220394134521,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 641.0872936248779,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 661.8051528930664,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 611.173152923584,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 677.0570278167725,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 619.1728115081787,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 614.7761344909668,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 689.2619132995605,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 726.233720779419,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 632.0178508758545,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 662.1522903442383,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 604.0260791778564,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 641.3290500640869,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 632.3163509368896,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 611.4749908447266,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 627.5279521942139,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 678.0869960784912,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 671.7190742492676,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 644.3729400634766,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 615.394115447998,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 617.3770427703857,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 608.6499691009521,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 631.4198970794678,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 589.5648002624512,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 638.5221481323242,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 642.7209377288818,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 613.8651371002197,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 623.7139701843262,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 647.0029354095459,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 639.096736907959,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 624.384880065918,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 626.8749237060547,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 651.1869430541992,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 611.879825592041,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 600.0990867614746,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 636.2648010253906,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 624.3441104888916,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 602.0338535308838,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 617.6731586456299,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 613.4169101715088,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 608.2460880279541,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 632.4858665466309,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 673.1259822845459,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 678.7619590759277,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 622.1182346343994,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 628.9961338043213,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 628.0717849731445,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 605.4608821868896,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 628.9808750152588,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 620.5141544342041,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 631.5100193023682,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 621.1583614349365,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 630.1329135894775,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 634.8550319671631,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 619.6200847625732,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 615.5037879943848,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 624.6819496154785,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 647.1431255340576,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 604.3500900268555,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 620.6378936767578,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 610.3410720825195,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 631.5619945526123,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 686.1140727996826,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 628.9799213409424,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 640.4571533203125,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 635.4241371154785,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 636.5270614624023,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 690.1612281799316,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 627.0608901977539,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 639.3337249755859,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 651.6048908233643,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 647.5851535797119,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 635.6348991394043,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 639.4798755645752,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 652.1139144897461,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 657.5090885162354,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 649.6181488037109,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 639.1551494598389,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 624.2151260375977,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 610.6679439544678,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 604.7029495239258,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 610.619068145752,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 602.2958755493164,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 672.6639270782471,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 663.9091968536377,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 612.0758056640625,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 667.1319007873535,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 672.806978225708,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 680.1400184631348,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 668.6208248138428,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 665.0118827819824,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 631.1991214752197,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 628.2711029052734,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 631.2887668609619,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 609.764814376831,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 623.2261657714844,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 635.6229782104492,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 648.639440536499,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 648.3049392700195,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 616.9660091400146,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 638.6260986328125,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 618.9558506011963,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 607.5878143310547,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 703.0069828033447,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 644.8681354522705,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 642.4059867858887,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 602.545976638794,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 618.4167861938477,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 608.6692810058594,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 628.7751197814941,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 636.7788314819336,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 624.1416931152344,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 616.3480281829834,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 661.5207195281982,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 670.9632873535156,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 607.2633266448975,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 603.6627292633057,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 600.7142066955566,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 634.5016956329346,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 601.5839576721191,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 658.3588123321533,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 653.4209251403809,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 646.9230651855469,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 660.412073135376,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 650.4268646240234,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 664.8590564727783,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 623.7761974334717,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 608.5710525512695,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 608.1979274749756,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 615.778923034668,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 651.6869068145752,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 676.18727684021,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 618.3497905731201,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 622.9310035705566,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 619.7943687438965,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 612.1249198913574,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 697.3471641540527,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 610.3420257568359,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 592.1211242675781,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 646.8751430511475,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 617.501974105835,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 617.5858974456787,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 615.8549785614014,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 606.132984161377,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 620.5940246582031,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 619.3559169769287,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 616.5440082550049,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 671.7209815979004,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 659.7900390625,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 672.9187965393066,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 619.7037696838379,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 627.4611949920654,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 656.3262939453125,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 678.9400577545166,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 667.9210662841797,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 661.1990928649902,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 657.6361656188965,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 597.9979038238525,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 597.121000289917,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 593.7938690185547,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 636.254072189331,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 635.7669830322266,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.8040084838867,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 634.1748237609863,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 642.7178382873535,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 641.5538787841797,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 646.5249061584473,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 625.3190040588379,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 621.8979358673096,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 636.1720561981201,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 626.9266605377197,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 644.528865814209,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 628.7517547607422,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 634.6323490142822,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 640.5460834503174,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 623.3038902282715,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 629.6391487121582,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 637.3708248138428,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 612.8151416778564,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 622.8001117706299,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 608.6201667785645,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 612.9968166351318,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 612.0710372924805,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 616.4469718933105,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 638.7879848480225,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 603.1570434570312,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 682.293176651001,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 684.7271919250488,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 619.8041439056396,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 640.2640342712402,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 641.5510177612305,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 645.0440883636475,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 620.5382347106934,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 621.1690902709961,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 627.7050971984863,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 626.0521411895752,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 638.5819911956787,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 639.6911144256592,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 640.93017578125,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 596.5220928192139,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 624.2802143096924,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 615.6060695648193,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 612.0090484619141,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 600.6627082824707,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 622.1909523010254,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 616.3971424102783,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 610.67795753479,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 620.5251216888428,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 652.7919769287109,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 652.7061462402344,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 627.9270648956299,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 636.4140510559082,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 632.4508190155029,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 636.6567611694336,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 634.084939956665,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 595.2620506286621,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 611.4633083343506,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 621.8438148498535,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 626.2409687042236,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 613.0728721618652,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 699.0439891815186,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 639.8391723632812,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 600.7580757141113,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 611.6139888763428,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 665.6649112701416,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 626.1289119720459,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 612.555980682373,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 609.9510192871094,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 617.1231269836426,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 653.7129878997803,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 633.939266204834,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 634.8438262939453,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 631.0698986053467,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 604.0782928466797,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 640.2370929718018,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 685.8329772949219,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 656.7122936248779,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 637.8207206726074,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 637.4838352203369,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 592.3221111297607,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 606.3532829284668,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 675.1201152801514,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 618.1309223175049,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 647.071123123169,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 630.0408840179443,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 635.1799964904785,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 634.2358589172363,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 598.7577438354492,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 624.2940425872803,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 639.9087905883789,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 628.7620067596436,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 627.7191638946533,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 654.3827056884766,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 664.2868518829346,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 603.4717559814453,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 669.823169708252,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 680.1271438598633,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 666.1770343780518,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 603.57666015625,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 641.3888931274414,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 599.2529392242432,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 610.7029914855957,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 622.2629547119141,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 670.9120273590088,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.3719940185547,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 665.5402183532715,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 671.7581748962402,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 610.368013381958,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 622.870922088623,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 633.9552402496338,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 664.1800403594971,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 692.0621395111084,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 607.5098514556885,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 600.4629135131836,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 610.8028888702393,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 653.0091762542725,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 645.8330154418945,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 656.3940048217773,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 656.602144241333,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 655.1260948181152,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 598.7818241119385,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 617.2561645507812,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 613.4841442108154,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 605.9470176696777,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 610.9061241149902,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 594.46120262146,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 612.7068996429443,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 605.4887771606445,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 612.4341487884521,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 648.4758853912354,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 601.9251346588135,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 602.2188663482666,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.1018657684326,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 623.0320930480957,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 642.4009799957275,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 603.3661365509033,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 610.0358963012695,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 604.5842170715332,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.2110614776611,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 602.3616790771484,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 604.7101020812988,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 599.1299152374268,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 601.7451286315918,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 620.2230453491211,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 607.4938774108887,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 641.6451930999756,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 624.2597103118896,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 622.0948696136475,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 604.8679351806641,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 594.9137210845947,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 637.0611190795898,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 606.6110134124756,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 650.040864944458,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 650.0468254089355,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 629.1258335113525,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 653.4278392791748,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 606.0988903045654,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 625.4539489746094,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 626.3699531555176,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 615.2589321136475,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 598.9692211151123,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 609.5287799835205,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 647.1590995788574,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 602.2918224334717,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 608.4091663360596,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 602.4899482727051,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 605.0455570220947,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 601.5207767486572,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 671.1058616638184,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 602.5111675262451,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 670.1841354370117,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 675.3840446472168,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 666.2781238555908,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 676.2282848358154,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 672.0340251922607,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 603.4588813781738,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 621.0122108459473,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.8850708007812,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 623.8880157470703,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 622.5519180297852,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 600.675106048584,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 598.2198715209961,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 641.6749954223633,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 631.2618255615234,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 672.9121208190918,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 640.2492523193359,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 638.444185256958,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 642.4338817596436,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 641.0140991210938,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 604.8109531402588,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 629.5480728149414,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 639.7089958190918,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 629.7810077667236,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 639.2560005187988,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 645.9658145904541,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 650.5570411682129,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 603.0941009521484,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 639.6710872650146,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 619.3721294403076,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 593.9459800720215,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 596.7872142791748,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 592.400074005127,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 594.531774520874,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 637.5281810760498,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 600.5749702453613,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 626.2779235839844,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 622.9071617126465,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 626.5699863433838,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 618.3297634124756,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 653.1989574432373,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 625.5719661712646,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 628.5088062286377,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 645.3680992126465,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 639.6231651306152,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 643.1500911712646,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 624.0148544311523,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 659.3339443206787,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 698.2612609863281,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 639.1909122467041,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 638.2882595062256,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 647.3720073699951,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 599.7738838195801,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 629.2190551757812,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 613.7030124664307,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 620.2449798583984,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 620.1448440551758,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 621.5360164642334,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 634.3438625335693,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 602.0059585571289,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 628.6749839782715,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 624.0458488464355,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 652.2641181945801,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 641.3280963897705,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 621.54221534729,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 678.0459880828857,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 600.3572940826416,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 675.8279800415039,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 625.3340244293213,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 638.5178565979004,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 636.4359855651855,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 604.7790050506592,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 628.9172172546387,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 608.8488101959229,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 632.2619915008545,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 643.4850692749023,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 629.0349960327148,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 633.5568428039551,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 634.0811252593994,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 659.2819690704346,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 606.0752868652344,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 636.73996925354,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 621.5131282806396,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 637.5381946563721,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 606.1580181121826,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 629.8420429229736,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 614.1209602355957,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 619.0948486328125,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 675.0872135162354,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 649.8780250549316,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 661.463737487793,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 618.9858913421631,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 613.5048866271973,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 602.2109985351562,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 598.4039306640625,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 624.1419315338135,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 597.1078872680664,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 615.527868270874,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 606.8050861358643,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 681.3869476318359,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 614.243745803833,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 618.4301376342773,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 612.7610206604004,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 681.8811893463135,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 635.2548599243164,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 635.7359886169434,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 628.345251083374,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 633.6851119995117,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 636.9469165802002,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 689.8469924926758,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 616.8577671051025,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 673.1288433074951,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 628.5440921783447,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 622.1308708190918,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 607.9130172729492,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 616.2528991699219,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 609.3759536743164,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 631.1020851135254,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 635.1461410522461,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 691.3032531738281,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 610.4691028594971,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 614.0799522399902,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 614.8800849914551,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 621.6731071472168,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 622.2448348999023,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 616.2660121917725,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 614.3159866333008,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 692.3179626464844,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 672.8172302246094,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 631.472110748291,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 733.7281703948975,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 759.0842247009277,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 730.2181720733643,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 627.0883083343506,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 629.0717124938965,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 616.610050201416,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 608.957052230835,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 680.6437969207764,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 661.2129211425781,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 736.8090152740479,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 702.808141708374,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 644.8938846588135,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 647.9780673980713,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 732.9380512237549,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 664.1228199005127,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 659.6992015838623,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 667.1438217163086,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 627.349853515625,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 652.0099639892578,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 626.2660026550293,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 700.1011371612549,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 690.4339790344238,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 662.5902652740479,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 660.7170104980469,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 624.5670318603516,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.9132041931152,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 700.1311779022217,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 607.2697639465332,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 597.412109375,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 608.381986618042,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 616.6598796844482,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 629.0981769561768,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 645.7500457763672,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 662.837028503418,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 671.6909408569336,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 690.6850337982178,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 701.6870975494385,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 593.238115310669,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 642.2197818756104,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 597.0408916473389,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 609.9321842193604,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 662.6930236816406,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 669.874906539917,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 651.6621112823486,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 739.8200035095215,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 655.2190780639648,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 655.3647518157959,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 611.7148399353027,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 677.8209209442139,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 638.1227970123291,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 677.5898933410645,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 616.7201995849609,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 675.969123840332,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 712.0921611785889,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 696.3467597961426,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 649.895191192627,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 724.3340015411377,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 627.9799938201904,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 630.3958892822266,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 611.2420558929443,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 600.1720428466797,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 610.438346862793,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 610.5530261993408,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 615.7338619232178,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 606.2850952148438,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 608.936071395874,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 603.7721633911133,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 601.5679836273193,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 677.4191856384277,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 585.0129127502441,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 659.649133682251,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 617.9471015930176,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 664.8540496826172,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 663.5191440582275,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 655.2090644836426,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 650.6178379058838,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 616.4469718933105,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 614.2711639404297,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 618.3350086212158,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 596.1909294128418,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 592.8609371185303,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 596.3780879974365,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 595.6640243530273,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 641.2191390991211,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 602.9219627380371,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 603.381872177124,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 602.8087139129639,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 604.3078899383545,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 602.5841236114502,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 609.5449924468994,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 605.7331562042236,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 605.8900356292725,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 660.7069969177246,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 618.3280944824219,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 614.3801212310791,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 600.9571552276611,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 647.9170322418213,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 653.6738872528076,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 631.7839622497559,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 643.0778503417969,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 622.0171451568604,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 683.8788986206055,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 603.6369800567627,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 636.9888782501221,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 593.3740139007568,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 609.8570823669434,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 609.0319156646729,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 600.5539894104004,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 674.4799613952637,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 604.9699783325195,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 630.8870315551758,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 653.6870002746582,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 605.8928966522217,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 666.8510437011719,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 671.4310646057129,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 675.3709316253662,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 633.8469982147217,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 633.3749294281006,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 628.1781196594238,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 620.4321384429932,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 597.0931053161621,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 613.4300231933594,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 595.6778526306152,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 644.2909240722656,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 620.499849319458,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 619.596004486084,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 618.8957691192627,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 597.2888469696045,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 594.8238372802734,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 643.5129642486572,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 603.5621166229248,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 608.9651584625244,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 612.4091148376465,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 639.575719833374,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 644.5002555847168,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 663.1739139556885,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 646.1398601531982,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 665.7037734985352,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 622.2620010375977,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 591.7301177978516,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 618.0830001831055,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 601.5269756317139,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 626.2478828430176,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 626.885175704956,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 624.8159408569336,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 628.8111209869385,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 590.5489921569824,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 665.5817031860352,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 588.360071182251,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 599.5650291442871,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 650.0980854034424,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 635.8530521392822,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 612.8687858581543,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 653.0969142913818,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 659.0290069580078,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 659.4510078430176,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 671.501874923706,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 644.0000534057617,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 627.9699802398682,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 632.8320503234863,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 614.7148609161377,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 599.9660491943359,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Terrible product, complete waste of money.",
+            "response_time_ms": 629.946231842041,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 602.3480892181396,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 629.8120021820068,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 613.9867305755615,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "The service was okay, nothing special.",
+            "response_time_ms": 611.1810207366943,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 605.9699058532715,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Disappointing and below expectations.",
+            "response_time_ms": 675.1470565795898,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 684.2927932739258,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Not sure what to think about this.",
+            "response_time_ms": 613.2616996765137,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "Exceptional value for the price.",
+            "response_time_ms": 650.3698825836182,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 598.1111526489258,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 596.6427326202393,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 624.053955078125,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 621.1869716644287,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "I'm somewhat satisfied with the product.",
+            "response_time_ms": 628.8249492645264,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Worst experience ever, would not recommend.",
+            "response_time_ms": 633.9797973632812,
+            "status_code": 200,
+            "sentiment": "{'negative': 1}"
+        },
+        {
+            "text": "This product is absolutely amazing!",
+            "response_time_ms": 632.8778266906738,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        },
+        {
+            "text": "Incredible customer support, thank you!",
+            "response_time_ms": 618.7713146209717,
+            "status_code": 200,
+            "sentiment": "{'positive': 1}"
+        }
+    ],
+    "performance_analysis": {
+        "total_requests": 790,
+        "successful_requests": 790,
+        "response_times": {
+            "mean_ms": 638.2082519651968,
+            "median_ms": 627.9369592666626,
+            "max_ms": 1039.9610996246338,
+            "min_ms": 585.0129127502441
+        },
+        "sentiment_distribution": {
+            "{'positive': 1}": 0.5253164556962026,
+            "{'negative': 1}": 0.47468354430379744
+        },
+        "error_rate": 0.0
+    }
+}

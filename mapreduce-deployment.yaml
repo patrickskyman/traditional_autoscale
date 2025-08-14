@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sentiment-mapreduce
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: sentiment-mapreduce
+  template:
+    metadata:
+      labels:
+        app: sentiment-mapreduce
+    spec:
+      containers:
+      - name: sentiment-processor
+        image: gcr.io/alpine-zodiac-436618-f5/sentiment-mapreduce:latest
+        env:
+        - name: GOOGLE_APPLICATION_CREDENTIALS
+          value: /etc/gcloud/alpine-zodiac.json
+        volumeMounts:
+        - name: gcloud-credentials
+          mountPath: /etc/gcloud
+          readOnly: true
+      volumes:
+      - name: gcloud-credentials
+        secret:
+          secretName: gcloud-credentials
+          items:
+          - key: alpine-zodiac.json
+            path: alpine-zodiac.json
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: sentiment-mapreduce-service
+spec:
+  selector:
+    app: sentiment-mapreduce
+  ports:
+    - protocol: TCP
+      port: 80           # The port that our service will expose
+      targetPort: 5000    # The port our Python app is listening on
+  type: LoadBalancer     # This creates an external IP for our service

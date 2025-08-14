@@ -1,0 +1,9 @@
+__pycache__
+*.csv
+*.log
+*.tmp
+*.pyc
+*.pyo
+autoscale_env
+*.DS_Store
+!alpinezodiac.json  # Explicitly include alpinezodiac.json
